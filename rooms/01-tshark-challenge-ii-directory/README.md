@@ -3,7 +3,7 @@
 - **Room:** [TShark Challenge II: Directory](https://tryhackme.com/room/tsharkchallengestwo)
 - **Tema:** análisis de tráfico de red con TShark y VirusTotal
 - **Dificultad:** Easy
-- **Estado:** En progreso
+- **Estado:** Completada (`100%`), validada en TryHackMe
 - **Entorno:** VM Browser-Based de TryHackMe; contenedor Docker opcional para VPN y herramientas
 
 ## Alcance y seguridad
@@ -53,7 +53,9 @@ file ./http-objects/<ejecutable>
 - **Objeto descargado:** nombre, tipo real y hash; no ejecutar la muestra.
 - **VirusTotal:** revisar los campos solicitados por la room y documentar solo los valores necesarios.
 
-## Resultado
+## Resultado validado
 
-Pendiente de completar tras recuperar la conectividad de la VM Browser-Based. Las respuestas se añadirán después de validarlas en TryHackMe.
+La room fue completada en la cuenta `hackadvisermx`. TryHackMe confirmó las diez respuestas y mostró la pantalla **Room completed**, con 300 puntos y el badge **Packet Master**.
+
+La resolución se hizo respetando el alcance del laboratorio: el PCAP y el ejecutable permanecieron en la VM Browser-Based, y el contenedor Docker se utilizó únicamente para la conectividad VPN y herramientas auxiliares.
 

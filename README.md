@@ -6,7 +6,7 @@ Write-ups en español de rooms de [TryHackMe](https://tryhackme.com/), organizad
 
 | Room | Tema | Estado |
 |---|---|---|
-| [TShark Challenge II: Directory](rooms/01-tshark-challenge-ii-directory/README.md) | Análisis de tráfico con TShark | En progreso |
+| [TShark Challenge II: Directory](rooms/01-tshark-challenge-ii-directory/README.md) | Análisis de tráfico con TShark | Completada (100%) |
 
 ## Método de trabajo
 
