@@ -12,6 +12,7 @@ Write-ups en español de rooms de [TryHackMe](https://tryhackme.com/), organizad
 | [Monday Monitor](rooms/04-monday-monitor/README.md) | Análisis de telemetría Sysmon en Wazuh | Completada (100%) |
 | [Mr. Phisher](rooms/05-mr-phisher/README.md) | Análisis estático de macros VBA y ofuscación XOR | Completada (100%) |
 | [Confidential](rooms/06-confidential/README.md) | Análisis de capas e imágenes de un PDF | Completada (100%) |
+| [Mayhem](rooms/07-mayhem/README.md) | Forense de PCAP y análisis de Havoc C2 | Completada (100%) |
 
 ## Método de trabajo
 
