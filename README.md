@@ -10,6 +10,7 @@ Write-ups en español de rooms de [TryHackMe](https://tryhackme.com/), organizad
 | [The Silverline Disclosure](rooms/02-the-silverline-disclosure/README.md) | Forense de Windows y respuesta ante fuga de datos | Completada (100%) |
 | [The Greenholt Phish](rooms/03-the-greenholt-phish/README.md) | Análisis de correo y adjuntos sospechosos | Completada (100%) |
 | [Monday Monitor](rooms/04-monday-monitor/README.md) | Análisis de telemetría Sysmon en Wazuh | Completada (100%) |
+| [Mr. Phisher](rooms/05-mr-phisher/README.md) | Análisis estático de macros VBA y ofuscación XOR | Completada (100%) |
 
 ## Método de trabajo
 
