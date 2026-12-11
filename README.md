@@ -7,6 +7,7 @@ Write-ups en español de rooms de [TryHackMe](https://tryhackme.com/), organizad
 | Room | Tema | Estado |
 |---|---|---|
 | [TShark Challenge II: Directory](rooms/01-tshark-challenge-ii-directory/README.md) | Análisis de tráfico con TShark | Completada (100%) |
+| [The Silverline Disclosure](rooms/02-the-silverline-disclosure/README.md) | Forense de Windows y respuesta ante fuga de datos | Completada (100%) |
 
 ## Método de trabajo
 
