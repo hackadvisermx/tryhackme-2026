@@ -1,0 +1,16 @@
+# TryHackMe 2026
+
+Write-ups en español de rooms de [TryHackMe](https://tryhackme.com/), organizados como repositorio hijo de la colección [CTF Writeups](https://github.com/hackadvisermx/ctf-writeups).
+
+## Rooms
+
+| Room | Tema | Estado |
+|---|---|---|
+| [TShark Challenge II: Directory](rooms/01-tshark-challenge-ii-directory/README.md) | Análisis de tráfico con TShark | En progreso |
+
+## Método de trabajo
+
+- Las máquinas y muestras se analizan únicamente dentro del entorno autorizado de TryHackMe.
+- Cuando la VPN del host no es suficiente, se usa un contenedor Docker con OpenVPN y las herramientas del laboratorio.
+- No se guardan en Git credenciales, perfiles `.ovpn`, cookies, tokens, PCAPs ni artefactos potencialmente peligrosos.
+
